@@ -1,0 +1,5 @@
+Booking_ID,Travel_Date,Category,Origin,Destination,Travel_Class,Qty,Duration_Days
+TRIP-99182,2026-01-10,Flight,JFK,SFO,Economy,,
+TRIP-99183,2026-02-05,Flight,JFK,LHR,Business,,
+TRIP-99184,2026-02-12,Hotel,,,Standard,,4
+TRIP-99185,2026-02-14,Rail,,,,280,

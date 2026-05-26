@@ -1,0 +1,6 @@
+Buchungsdatum,Werk,Materialnummer,Materialbezeichnung,Menge,ME,Belegnummer
+10.01.2026,DE01,FUEL_DIESEL,Stationary Generator Fuel,12000,L,SAP-009181
+15.01.2026,DE01,PROCURE_STEEL,Structural Steel,15,5,TO,SAP-009182
+28.02.2026,DE01,FUEL_PETROL,Petrol Fleet Fuel,450.75,L,SAP-009183
+05.03.2026,DE01,FUEL_DIESEL,Emergency Generator Spike,952800,L,SAP-009184
+14.03.2026,PLANT_UNKNOWN,FUEL_DIESEL,Unknown plant code diesel,2200,L,SAP-009185
